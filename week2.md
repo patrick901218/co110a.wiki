@@ -208,3 +208,4 @@ CHIP DMux8Way {
 ```
 
 # 七段顯示器 
+![圖片](https://raw.githubusercontent.com/patrick901218/co110a/master/%E4%B8%83.jpg)
