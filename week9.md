@@ -1,3 +1,4 @@
+皆參考其他同學的!
 # Memory
 ```
 // This file is part of www.nand2tetris.org
