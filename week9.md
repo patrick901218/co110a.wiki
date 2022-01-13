@@ -44,6 +44,7 @@ CHIP Memory {
     Mux16(a = X, b = Z, sel = address[14], out = out);
 }
 ```
+![圖](https://raw.githubusercontent.com/patrick901218/co110a/master/MRM.jpg)
 # Computer
 ```
 // This file is part of www.nand2tetris.org
