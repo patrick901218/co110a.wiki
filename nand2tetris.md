@@ -16,4 +16,3 @@
 
 * [week9](https://github.com/patrick901218/co110a/wiki/week9)
 
-* [week10](https://github.com/patrick901218/co110a/wiki/week10)
