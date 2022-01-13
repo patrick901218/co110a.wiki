@@ -74,3 +74,4 @@ CHIP Computer {
     ROM32K(address=NInstruction, out=instruction);
 }
 ```
+![圖](https://raw.githubusercontent.com/patrick901218/co110a/master/PC.jpg)
